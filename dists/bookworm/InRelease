@@ -5,7 +5,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: bookworm
 Codename: bookworm
-Date: Fri, 27 Nov 2026 12:50:57 UTC
+Date: Sat, 28 Nov 2026 12:02:36 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
@@ -32,8 +32,8 @@ SHA256:
  a23d4aca4fa2feb9b5a0d89ed7eb4027c8c664ae5014a5327d381bc6e958d1f6 180 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCawl8sQAKCRAmgfqfZsjd
-pe0MAP91Hb42bT6UuplsBtVxK+oUf41UwelNbhpa8q5Vi7XCPgD9EdSCfvArTVn/
-gs8JGXMuNjISt7+FSPMgOimeMI02QQc=
-=/QeB
+iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCawrC3AAKCRAmgfqfZsjd
+peC6AP9M+znV8bNPOq91eHMWhlvqLMKBuZn90mhiszQ9ezSN+QEAzvGy7HaP1CR6
+LODCFk6zAPzBXYCR8YJEGHaQO5h+Xww=
+=EYyl
 -----END PGP SIGNATURE-----
