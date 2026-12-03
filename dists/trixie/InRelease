@@ -5,35 +5,35 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: trixie
 Codename: trixie
-Date: Tue, 01 Dec 2026 21:39:54 UTC
+Date: Thu, 03 Dec 2026 02:45:05 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
 MD5Sum:
- 8271602c0f37826684753033fffedfcc 1795 main/binary-amd64/Packages
- 648fa2e817425194bdf60680fbc15d6f 712 main/binary-amd64/Packages.gz
+ d4932cff271db9c38266abacaa88a46d 1795 main/binary-amd64/Packages
+ 58ae1585e0e493df0772d47a0bf33b07 713 main/binary-amd64/Packages.gz
  dd5993c1d254a4864c186ac449172a5d 178 main/binary-amd64/Release
- d3ff6a8b473528c4863e87c98fd19a7f 1795 main/binary-arm64/Packages
- fbe6f62309f7cfca0447a340779a94d8 709 main/binary-arm64/Packages.gz
+ 2623db38612449d8b9c30077dd6b12d3 1795 main/binary-arm64/Packages
+ ea4256a57a20392f5e532836cc8c03fd 713 main/binary-arm64/Packages.gz
  2b52ae0f20bc8de003aa7eb4b829082c 178 main/binary-arm64/Release
 SHA1:
- 242616dc0cf2c237eb3d65edf854575693e5eaed 1795 main/binary-amd64/Packages
- d3b355d6a3cccf3dfc5fa89aee256fdb8fb0de45 712 main/binary-amd64/Packages.gz
+ 76a4a8ea3d82cc9db8b37ab4e2408390c1e60912 1795 main/binary-amd64/Packages
+ 06d4477ee065a355a1039a7182a401971c9f0563 713 main/binary-amd64/Packages.gz
  597cabdbcf80e0351991fa90912b8165085aa42a 178 main/binary-amd64/Release
- b30d6906d122add211e596d6dd2ce33b2f6395dd 1795 main/binary-arm64/Packages
- 6e514e198a14ef455462ebb376c12cafb71edcda 709 main/binary-arm64/Packages.gz
+ 649bd7aee8ccac05985238f96532ff009349ba86 1795 main/binary-arm64/Packages
+ dd5d450cc58569a53efff4d13cc62eb317c73162 713 main/binary-arm64/Packages.gz
  737b97c160c59d41e80b8c9d5497d08bffdaec7e 178 main/binary-arm64/Release
 SHA256:
- ab79858aec16e065cc6c1655aee4a7fd79c77cea883ce27611d613e44052cbfb 1795 main/binary-amd64/Packages
- bdda19022d22b5141ea8144a21c118cbc41cdea1fb4e5fd1e4940699db8bb192 712 main/binary-amd64/Packages.gz
+ cc8816b5236d075816ac99cd27c62e64030819abaffeb71d274582a7bd60a9d3 1795 main/binary-amd64/Packages
+ 2fd082bed71dffd971cab630e57d920800054a7cd22ec712b7f8a867c7f83477 713 main/binary-amd64/Packages.gz
  ba37f34093dd5bf6291d5594d582bd2a91edea1ac6a411d3f98478d31be109f8 178 main/binary-amd64/Release
- ba5b4b52774261479b84a65328a265e757168c46306d830f62795ead9b4f5d68 1795 main/binary-arm64/Packages
- 02de7ad3bfb0047d1a20c304212c21a35a09d9a18908fde7b914217756321de6 709 main/binary-arm64/Packages.gz
+ 726f90d3b9fd069fdf1806177251d39a53f5e2897ec438e970cf8f734713d0c5 1795 main/binary-arm64/Packages
+ 13e2d8ca56f3f5caa6361615e187948fe06a8e73eb84a5e3d75930c9319fd406 713 main/binary-arm64/Packages.gz
  66ef3597a63bd6144a232aa265905c8d925008dc8a36a693c640676df29076cc 178 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCaw8+qgAKCRAmgfqfZsjd
-pUX4AQDkzRUM6kS/5Bd35BCTwAMRX2J1DkPK7n8QP1a1ZlbhnAD8CbK6MwRBoRiJ
-hTsBi9+UNfYIz32PPJBDYRTeibBH/w4=
-=FQuU
+iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCaxDXsQAKCRAmgfqfZsjd
+pUHkAQC0PwbI6GbTtgZtxyAgxHqKxFTBsAt+iMqSytzVyD9qtQD/WB5a3pmwFeYe
+SkjTzQGmjX6blQ+nf25v8EPNNPaIZwE=
+=PLK7
 -----END PGP SIGNATURE-----

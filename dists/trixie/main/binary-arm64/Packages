@@ -19,7 +19,7 @@ Description: NGINX virtual host traffic status dynamic module
  Built against the NGINX packages supplied by the operating system.
 
 Package: nginx-http-vts-module
-Version: 0.2.7-1~trixie+nginx1.26.3.3+deb13u11
+Version: 0.2.7-1~trixie+nginx1.26.3.3+deb13u12
 Architecture: arm64
 Maintainer: nginx-vts-packages contributors <noreply@github.com>
 Installed-Size: 222
@@ -28,11 +28,11 @@ Recommends: nginx
 Homepage: https://github.com/vozlt/nginx-module-vts
 Priority: optional
 Section: httpd
-Filename: pool/main/n/nginx-http-vts-module/nginx-http-vts-module_0.2.7-1~trixie+nginx1.26.3.3+deb13u11_arm64.deb
-Size: 71972
-SHA256: 0e13ef169c9ce106e79c948f11a99a7270c378e55b8daf57842cfe89c56d237f
-SHA1: 981a31e8bde83cc4ba3a9ae3c3da17dc12b13dca
-MD5sum: 37765b0b4fc6d94d44c0650c086828ce
+Filename: pool/main/n/nginx-http-vts-module/nginx-http-vts-module_0.2.7-1~trixie+nginx1.26.3.3+deb13u12_arm64.deb
+Size: 72052
+SHA256: a3e82c927dd044a038721c45353051103216cfab1380d08e3319a2f5ee083f79
+SHA1: 04f9c8a018f5bb5cf8dbca185136cf69d9b1f6a5
+MD5sum: 87cbcd6144e84d58a6fb9b312384b0ec
 Description: NGINX virtual host traffic status dynamic module
  Dynamic HTTP module providing virtual host, upstream, and response status
  metrics, including output suitable for Prometheus-compatible systems.
