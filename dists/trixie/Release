@@ -2,7 +2,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: trixie
 Codename: trixie
-Date: Sun, 06 Dec 2026 12:17:13 UTC
+Date: Mon, 07 Dec 2026 13:54:27 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
