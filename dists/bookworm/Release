@@ -2,7 +2,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: bookworm
 Codename: bookworm
-Date: Tue, 08 Dec 2026 14:44:00 UTC
+Date: Wed, 09 Dec 2026 17:05:00 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
