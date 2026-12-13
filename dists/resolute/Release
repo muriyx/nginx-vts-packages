@@ -2,7 +2,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: resolute
 Codename: resolute
-Date: Sat, 12 Dec 2026 18:37:35 UTC
+Date: Sun, 13 Dec 2026 18:05:43 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
