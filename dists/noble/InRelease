@@ -5,35 +5,35 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: noble
 Codename: noble
-Date: Sun, 13 Dec 2026 18:05:43 UTC
+Date: Mon, 14 Dec 2026 19:45:04 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
 MD5Sum:
- dc9970c056ac02c28ef93b7b6ac1c8b9 1795 main/binary-amd64/Packages
- bc2751facbe14e7bd8204eb669767927 714 main/binary-amd64/Packages.gz
+ 00755a410a6175bea742005c0fff4c63 1795 main/binary-amd64/Packages
+ 77cb2610f8b24bd295a9397a7c4f0e35 712 main/binary-amd64/Packages.gz
  c7ed08cc44e446ebbcefbe7602a2bca4 177 main/binary-amd64/Release
- 28b861514b62ea6e48f101ea5d8dd429 1795 main/binary-arm64/Packages
- 63a7b13396ffa31b3de00e1acbe2d154 715 main/binary-arm64/Packages.gz
+ e7cd5a95c8e9879062342cc4a2765f77 1795 main/binary-arm64/Packages
+ 6fe60c72f1e74b2baa95e5c58532326d 715 main/binary-arm64/Packages.gz
  1e97e66fe0d8dc1675334c8a19e211cf 177 main/binary-arm64/Release
 SHA1:
- eb21a22649ac3ff5be8e978f04a208da2a61cc0e 1795 main/binary-amd64/Packages
- c8a7a16f0dd67039ea9eccbca65a84f5160320c2 714 main/binary-amd64/Packages.gz
+ b760154fcf645bc39ec0c8a75e2beeb10957a8b9 1795 main/binary-amd64/Packages
+ f57897c5ee519446886eba30da632d8db32a2fea 712 main/binary-amd64/Packages.gz
  bc6f95ab787447abd52badd01dd29edb70337c67 177 main/binary-amd64/Release
- 263021f9d303fd518cdd53dae559b3b27df8f77c 1795 main/binary-arm64/Packages
- dd5343ea5205f959eeb239a63739e52991f82f38 715 main/binary-arm64/Packages.gz
+ 605c1bf61dc5fb8d73caee682fbf54de47bd6b51 1795 main/binary-arm64/Packages
+ 11925fb6819643de1330a4aff226c9b20fa36f3d 715 main/binary-arm64/Packages.gz
  d2c4435cf369c8fc2a56c19a23d8c0ab262d799a 177 main/binary-arm64/Release
 SHA256:
- 5714a7698240013866bf1dfe54e9c326dc444d50fb0bbcd4e480fc7c4059047d 1795 main/binary-amd64/Packages
- 52c0784bd572fc1e42bcb7339b75609a443605c9801375d0e0521c26d3a3b8f9 714 main/binary-amd64/Packages.gz
+ 47cdaec1ec329a4d56a644123feca698078f620f1528ade47ec1721f4f79d6e2 1795 main/binary-amd64/Packages
+ 8aa9d7ce5b4967d6eb07f5fa70b777a7d6904e1b24ccd6cb6da6bf3675e4241b 712 main/binary-amd64/Packages.gz
  acea472745d9b0f537be7aea9d7373d7b580ab9996b761b2a0e80c4f4809fac2 177 main/binary-amd64/Release
- c239d13dedb574e5d75028b1b624b62034baf10925875ba756460b9ff34eeb16 1795 main/binary-arm64/Packages
- f45adf3a76acf277d06edd821678e5626b9a66f16feded09c36ac831b067bb64 715 main/binary-arm64/Packages.gz
+ fc14a53d577c7e899fc120c3fb4d6f5c05a27a032db381fe382b8453830c6727 1795 main/binary-arm64/Packages
+ b7d4d3e4b56045ce3948b864db53609f4b13dc4c7c07eb1971e507333a6610ee 715 main/binary-arm64/Packages.gz
  f7d1f5ab8290a20a0ebac6e4cc7b9c6311ed9f5123898d0709322bf911e65854 177 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCax7edwAKCRAmgfqfZsjd
-pdxfAQDKOxSUhIW45Aar5Dp2m7fbY2lsjMYxvXFSQxKQf2qQvwEA3qwZXrw1F783
-zSW8GJQi1H404yK6pdlCEavIh0wwvwE=
-=mgon
+iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCayBHQAAKCRAmgfqfZsjd
+pfHQAQDj8WgWXANjn02IO9F4ufKZhlyxK3VNaoHsp0X2OvI67gEAvkpo8wz6aEOF
+ZEvjM5fhOwxBikcSCsqTAlbN9Zy7rQQ=
+=JNaD
 -----END PGP SIGNATURE-----
