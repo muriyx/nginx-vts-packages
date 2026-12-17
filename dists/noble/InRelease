@@ -5,7 +5,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: noble
 Codename: noble
-Date: Wed, 16 Dec 2026 14:47:44 UTC
+Date: Thu, 17 Dec 2026 10:17:02 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
@@ -32,8 +32,8 @@ SHA256:
  f7d1f5ab8290a20a0ebac6e4cc7b9c6311ed9f5123898d0709322bf911e65854 177 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCayKkkAAKCRAmgfqfZsjd
-pUt5AQCPiCeZ56VZTYKb0xtgfd9WoEkjha0Qo9rF704mbiJUqwD/ciLA1jAWDROF
-1PonkN3sAqFU59nPs0ZioVr3eNAZOww=
-=H+zW
+iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCayO2ngAKCRAmgfqfZsjd
+pUr1AP4wc4+LcltTBs4dkfW0kR9ZwUvtBRFAorekgm2ARyXR9QD/RL1XS7E/qlgj
+QqmNZnuDIrRuhlC89RTHbHidP6VAjAY=
+=GRRg
 -----END PGP SIGNATURE-----
