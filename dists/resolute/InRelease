@@ -5,7 +5,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: resolute
 Codename: resolute
-Date: Wed, 23 Dec 2026 10:32:19 UTC
+Date: Thu, 24 Dec 2026 10:44:27 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
@@ -32,8 +32,8 @@ SHA256:
  9d235a16dba61abe13f27547e8da36b70859e9739c9ec7dba507affdde4f7f94 180 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCayujMwAKCRAmgfqfZsjd
-pcMsAPsGJ3bsB4rWvphBd9lgLGUm8LNS2qUshoKPs5qAct/nBAD7B0Ilp367ZIxC
-RQR96gBALseM9c8j2kEBz2ZoGfjNswk=
-=SxkB
+iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCayz3iwAKCRAmgfqfZsjd
+pS9IAQC/qxowVetwqCNEUKTC/HdG6oZT+MqTZxaqDxQFk5AYGAD9Fg8f8y6CKPmU
+/Ive0H4gUf2nIQw6aR9ICQuTzjxOigw=
+=y13i
 -----END PGP SIGNATURE-----
