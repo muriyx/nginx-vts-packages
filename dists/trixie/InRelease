@@ -5,7 +5,7 @@ Origin: nginx-vts-packages
 Label: nginx-vts-packages
 Suite: trixie
 Codename: trixie
-Date: Mon, 28 Dec 2026 11:58:20 UTC
+Date: Tue, 29 Dec 2026 11:23:37 UTC
 Architectures: amd64 arm64
 Components: main
 Description: nginx-module-vts packages for stock Debian and Ubuntu NGINX
@@ -32,8 +32,8 @@ SHA256:
  66ef3597a63bd6144a232aa265905c8d925008dc8a36a693c640676df29076cc 178 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCazJO3AAKCRAmgfqfZsjd
-pZaAAQCqJUp0pMLDYiQwc3ccAGkVvqPVBJ04ADkQYSHNNptsfQD/eq3eR8JwpaDg
-gPOJ5nCnv/YgsmlrxOOAaHo+Nn8gmgM=
-=GNK3
+iHUEARYKAB0WIQTpwg5rOYPaYGuMDUomgfqfZsjdpQUCazOYOQAKCRAmgfqfZsjd
+pTwSAQDoOIfCEes2gs2wQYnasgzCbvvYqqJDbrETHLGeSqkAtAD/aleqwI2YlTzl
+aHAkuBHB2BqixRr0xkAQP2kOqS5MbQk=
+=px5P
 -----END PGP SIGNATURE-----
